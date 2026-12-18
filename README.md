@@ -75,3 +75,13 @@ All `/notes` routes and `/auth/profile` need `Authorization: Bearer <token>`.
 - **.env change ignored:** restart with `npx expo start -c`.
 
 This setup uses plain HTTP and is for local development. Use HTTPS and login rate limiting before putting it online.
+## 📸 Screenshots
+
+### Login
+![Login](screenshots/login.png)
+
+### Home
+![Home](screenshots/home.png)
+
+### Add Note
+![Add Note](screenshots/add-note.png)
