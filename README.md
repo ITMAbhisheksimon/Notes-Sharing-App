@@ -78,10 +78,10 @@ This setup uses plain HTTP and is for local development. Use HTTPS and login rat
 ## 📸 Screenshots
 
 ### Login
-![Login](screenshots/login.png)
+![Login](screenshots/login.PNG)
 
 ### Home
-![Home](screenshots/home.png)
+![Home](screenshots/home.PNG)
 
 ### Add Note
-![Add Note](screenshots/add-note.png)
+![Add Note](screenshots/add-note.PNG)
